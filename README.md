@@ -121,6 +121,38 @@ All in One的中转站聚合平台
 | Levogat | 0.07x~1.8x | 0.18x~2.2x | 0.15x~1.91x | - | [api.levogat.com](https://api.levogat.com/) |
 | BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
 
+| APIClaw | 包月 | 包月 | - | - | [apiclaw.biz](https://apiclaw.biz/) |
+| TeamoRouter | 0.1x~0.2x | 0.1x~0.2x | 0.1x~0.2x | - | [teamorouter.cn](https://teamorouter.cn/) |
+| hohocode | 按量 | 0.35x起 | - | - | [hohocode.ai](https://hohocode.ai/) |
+| Tokens Forge | 按量 | 按量 | 按量 | - | [tokens-forge.com](https://tokens-forge.com/) |
+| WanAPIs | 按量 | 按量 | 按量 | - | [wanapis.com](https://wanapis.com/) |
+| PingCode AI | 按量 | 按量 | 按量 | - | [pingcode.ai](https://pingcode.ai/) |
+| 狸念API | 1x | 1x | 1x | - | [api.linianai.com](https://api.linianai.com/) |
+| huanvel | 0.15x | 0.6x | - | - | [huanvel.com](https://huanvel.com/) |
+| Redapi | 按量 | 按量 | 按量 | - | [redapi.vip](https://redapi.vip/) |
+| Tapix AI | 0.7x | 0.7x | 0.7x | - | [tapixai.com](https://tapixai.com/) |
+| 北洛API | 按量 | 按量 | 按量 | - | [beiluoxi.xyz](https://beiluoxi.xyz/) |
+| 九歌中转站 | 按量 | 按量 | 按量 | - | [api.tdcqcx.cn](https://api.tdcqcx.cn/) |
+| CodeI Lab | 按量 | 按量 | - | - | [www.codeilab.com](https://www.codeilab.com/) |
+| Y-API | 0.1x | 0.1x | - | - | [y-api.bestvirtualgoods.com](https://y-api.bestvirtualgoods.com/) |
+| Moduck 模鸭 | 按量 | 按量 | 按量 | - | [moduck.ai](https://moduck.ai/) |
+| l7shop | 0.1x | - | - | - | [l7shop.xyz](https://l7shop.xyz/) |
+| Shannon API | 1x | 1x | 1x | - | [shannonapi.xyz](https://shannonapi.xyz/) |
+| TokenDos | 按量 | 按量 | 按量 | - | [www.tokendos.com](https://www.tokendos.com/) |
+| 蛋炒饭API | 0.07x起 | 按量 | 按量 | - | [proxygpt.cc.cd](https://proxygpt.cc.cd/) |
+| TokenWorks | 按量 | 按量 | 按量 | - | [www.token8341.com](https://www.token8341.com/) |
+| 夸父社API | 1x | 1x | 1x | - | [kuafushe.cc](https://kuafushe.cc/) |
+| 灵眸AI | 1x | 1x | 1x | - | [api.lmuai.ai](https://api.lmuai.ai/) |
+| AlphaTech API | 按量 | 按量 | 按量 | - | [alphatech.net.cn](https://alphatech.net.cn/) |
+| ModelRush | 按量 | 按量 | 按量 | - | [modelrush.ai](https://modelrush.ai/) |
+| cocodot | 0.8x起 | 0.8x起 | 0.8x起 | - | [cocodot.co](https://cocodot.co/) |
+| JMax | 按量 | 按量 | - | - | [jmax.cc](https://jmax.cc/) |
+| AllRouter | 0.7x起 | 0.7x起 | - | - | [allrouter.ai](https://allrouter.ai/) |
+| Wappkit API | 按量 | 按量 | 按量 | - | [api.wappkit.com](https://api.wappkit.com/) |
+| 合租巴士 | 0.2x起 | 按量 | - | - | [hezu.ink](https://hezu.ink/) |
+| code0 | 1x | 1x | 1x | - | [code0.ai](https://code0.ai/) |
+| YAPI | 按量 | 按量 | 按量 | - | [yapi.uk](https://yapi.uk/) |
+
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=mn-api/awesome-ai-proxy&type=Date)](https://star-history.com/#mn-api/awesome-ai-proxy&Date)
