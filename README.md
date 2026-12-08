@@ -119,8 +119,6 @@ All in One的中转站聚合平台
 | Midalo 米搭 | 0.15x~3.8x | 0.2x~2.8x | - | - | [model.midalo.ai](https://model.midalo.ai/) |
 | LinkAGI | 0.08x~0.35x | 0.3x~1.8x | 0.4x~0.8x | - | [api.linktoagi.com](https://api.linktoagi.com/) |
 | Levogat | 0.07x~1.8x | 0.18x~2.2x | 0.15x~1.91x | - | [api.levogat.com](https://api.levogat.com/) |
-| BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
-
 | APIClaw | 包月 | 包月 | - | - | [apiclaw.biz](https://apiclaw.biz/) |
 | TeamoRouter | 0.1x~0.2x | 0.1x~0.2x | 0.1x~0.2x | - | [teamorouter.cn](https://teamorouter.cn/) |
 | hohocode | 按量 | 0.35x起 | - | - | [hohocode.ai](https://hohocode.ai/) |
@@ -152,6 +150,7 @@ All in One的中转站聚合平台
 | 合租巴士 | 0.2x起 | 按量 | - | - | [hezu.ink](https://hezu.ink/) |
 | code0 | 1x | 1x | 1x | - | [code0.ai](https://code0.ai/) |
 | YAPI | 按量 | 按量 | 按量 | - | [yapi.uk](https://yapi.uk/) |
+| BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
 
 ## Star History
 
