@@ -151,6 +151,7 @@ All in One的中转站聚合平台
 | code0 | 1x | 1x | 1x | - | [code0.ai](https://code0.ai/) |
 | YAPI | 按量 | 按量 | 按量 | - | [yapi.uk](https://yapi.uk/) |
 | BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
+| 雪绒驿站 | 0.01x~0.08x | 0.02x~0.22x | 0.05x~0.12x | - | [xuerongyizhan.cloud](https://xuerongyizhan.cloud) |
 
 ## Star History
 
