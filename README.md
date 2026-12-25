@@ -124,7 +124,7 @@ All in One的中转站聚合平台
 | WanAPIs | 按量 | 按量 | 按量 | - | [wanapis.com](https://wanapis.com/) |
 | PingCode AI | 按量 | 按量 | 按量 | - | [pingcode.ai](https://pingcode.ai/) |
 | 狸念API | 1x | 1x | 1x | - | [api.linianai.com](https://api.linianai.com/) |
-| huanvel | 0.15x | 0.6x | - | - | [huanvel.com](https://huanvel.com/) |
+| huanvel | 0.11x~0.2x | 0.37x~0.7x | 0.25x~0.45x | - | [huanvel.com](https://huanvel.com/) |
 | Redapi | 按量 | 按量 | 按量 | - | [redapi.vip](https://redapi.vip/) |
 | Tapix AI | 0.7x | 0.7x | 0.7x | - | [tapixai.com](https://tapixai.com/) |
 | 北洛API | 按量 | 按量 | 按量 | - | [beiluoxi.xyz](https://beiluoxi.xyz/) |
