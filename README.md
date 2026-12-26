@@ -181,6 +181,7 @@ All in One的中转站聚合平台
 | 码愿 WishToApp | 0.045x~0.165x | 0.345x~1.265x | 0.23x~0.518x | - | [sub2api.wishtoapp.com](https://sub2api.wishtoapp.com/) |
 | Xcode API | 0.15x~0.6x | 0.35x~2.6x | 0.6x~0.8x | - | [xcodebest.com](https://xcodebest.com/) |
 | vola | 0.05x | - | - | - | [vola.buzz](https://vola.buzz/) |
+| QuickRouter | 按量 | 按量 | 按量 | - | [quickrouter.ai](https://quickrouter.ai/) |
 
 ## Star History
 
