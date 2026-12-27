@@ -8,8 +8,7 @@ All in One的中转站聚合平台
 - 将M个中转站的API转发给N个用户
 - 免去您选择中转站的烦恼，提供市面上性价比最高、模型最全面的AI API中转接口
 - 保证定价与最低价中转站相同
-- 注册即赠送1刀余额
-- 支持高并发，可开具发票
+- 注册即赠送1刀余额- 支持高并发，可开具发票
 - 已进行中国大陆延迟优化
 - 对接入的API源站进行实时质量监测
 - 主力低价分组：`codex` 0.2x / `claude-max` 1.0x / `Gemini特价` 0.3x / `grok特惠` 0.2x / `国模特惠` 0.1x / `国模稳定` 0.3x
@@ -148,7 +147,7 @@ All in One的中转站聚合平台
 | code0 | 1x | 1x | 1x | - | [code0.ai](https://code0.ai/) |
 | YAPI | 按量 | 按量 | 按量 | - | [yapi.uk](https://yapi.uk/) |
 | BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
-| 雪绒驿站 | 0.01x~0.08x | 0.02x~0.22x | 0.05x~0.12x | - | [xuerongyizhan.cloud](https://xuerongyizhan.cloud) |
+| 雪绒驿站 | 0.02x~0.07x | 0.02x~0.22x | 0.05x~0.12x | 优秀 | [xuerongyizhan.cloud](https://xuerongyizhan.cloud) |
 | MartLLM | 0.011x~1x | 0.206x~1x | 0.006x~0.611x | - | [martllm.com](https://martllm.com/) |
 | RouteMesh | 按量 | 按量 | 按量 | - | [www.routemesh.ai](https://www.routemesh.ai/) |
 | 合流 API | - | 0.1x | - | - | [interflow.lumemodo.com](https://interflow.lumemodo.com/) |
