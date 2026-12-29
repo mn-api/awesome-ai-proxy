@@ -192,3 +192,8 @@ All in One的中转站聚合平台
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=mn-api/awesome-ai-proxy&type=Date)](https://star-history.com/#mn-api/awesome-ai-proxy&Date)
+
+## 福利活动
+
+- **硅基流动 SiliconFlow**：新用户注册实名共得¥32代金券（认证专享礼¥16活动中心手动领取+邀请券¥16自动到账），活动至2026-12-31，PC端实名。[注册链接（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm)
+
