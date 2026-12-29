@@ -21,6 +21,7 @@ All in One的中转站聚合平台
 - https://apiranking.com/
 - https://gptgo.cc/
 - https://token-scope.com/
+- https://zhongzhuancha.com/transit
 
 ## API中转站列表
 
@@ -188,6 +189,12 @@ All in One的中转站聚合平台
 | AzYun | 1.5x | 1.5x | 1.5x | - | [www.azyun.com](https://www.azyun.com/) |
 | AG_> | 0.1x~0.15x | 0.27x | - | - | [api.getag.org](https://api.getag.org/) |
 | PiCode AI | 按量 | 按量 | 按量 | - | [picode.ai](https://picode.ai/) |
+| 橙子 API | 0.07x~0.13x | 按量 | 按量 | - | [chengzi-api.com](https://chengzi-api.com/) |
+| WUMU | 0.05x起 | 按量 | - | - | [wumuai.com](https://wumuai.com/) |
+| TENX API | 0.1x~1x | - | - | - | [10api.xyz](https://10api.xyz/) |
+| TokenRail | 0.05x~0.25x | 0.15x~0.55x | 0.2x~0.5x | - | [tokenrail.org](https://tokenrail.org/) |
+| 魔云 MOYUN AI | 按量 | 0.07x~1.43x | 按量 | - | [moyunai.net](https://moyunai.net/) |
+| AP中转站 | 0.06x~1x | 0.09x~1x | 0.2x~0.45x | - | [sub.ap-sub.com](https://sub.ap-sub.com/) |
 
 ## Star History
 
