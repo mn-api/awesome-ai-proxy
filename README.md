@@ -21,6 +21,7 @@ All in One的中转站聚合平台
 - https://apiranking.com/
 - https://gptgo.cc/
 - https://token-scope.com/
+- [中转查 (Zhongzhuancha)](https://zhongzhuancha.com/transit) — 30+ 家 AI API 中转站 72 小时真实调用可用率监测、三榜成绩与公开比价（配套开源检测 CLI：https://github.com/abcabc354/zhongzhuancha-relay-audit）
 
 ## API中转站列表
 
