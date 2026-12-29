@@ -13,7 +13,8 @@ All in One的中转站聚合平台
 - 已进行中国大陆延迟优化
 - 对接入的API源站进行实时质量监测
 - 主力低价分组：`codex` 0.2x / `claude-max` 1.0x / `Gemini特价` 0.3x / `grok特惠` 0.2x / `国模特惠` 0.1x / `国模稳定` 0.3x
-- 生图：`nano-banana-3` ¥0.10/次、`gpt-image-2.6*-cf` ¥0.02/次
+- 生图：`nano-banana-3` ¥0.10/次、`grok-imagine-image-2.0` ¥0.15/次、`gpt-image-2.6*-cf` ¥0.01/次
+- 视频：`muse-video` / `muse-video-2.0` ¥0.04/秒、`minimax-h3` ¥0.05/秒起（2K ¥0.15/秒）、`grok-imagine-video-1.5` ¥0.10/秒起
 
 ## API中转站比价
 - https://www.aiapipk.com
@@ -59,7 +60,6 @@ All in One的中转站聚合平台
 | Hi-Code | 0.1x~1.12x | 0.15x~1.4x | - | - | [hi-code.cc](https://hi-code.cc/) |
 | 27API | - | - | 20x | - | [27api.com](https://27api.com/) |
 | CCTQ | 0.04x~0.3x | 1x~1.5x | - | - | [www.cctq.ai](https://www.cctq.ai/) |
-| corealgos | 0.06x~0.32x | 3.33x | 2x~4x | - | [corealgos.com](https://corealgos.com/) |
 | CoreCode | 0.64x~0.8x | 1.9x~3.08x | - | - | [corecode.live](https://corecode.live/) |
 | 聚星AI | 0.48x~1.6x | 3.2x | 1.1x~2.57x | - | [www.juxingai.xyz](https://www.juxingai.xyz/) |
 | OmniaKey | 0.6x~2.67x | 1.87x~5.33x | 2x~3.56x | - | [omniakey.com](https://omniakey.com/) |
@@ -115,7 +115,6 @@ All in One的中转站聚合平台
 | 超稳API | 0.07x~1.8x | 0.18x~2.2x | 0.15x~1.91x | - | [apiniuma.com](https://apiniuma.com/) |
 | BoomBit | - | 0.2x~0.22x | - | - | [boombit.online](https://boombit.online/) |
 | 蜂桥 AI | 0.12x~1.2x | 0.1x~1x | 0.4x~1x | - | [beeaicloud.com](https://beeaicloud.com/) |
-| LinkAGI | 0.08x~0.35x | 0.3x~1.8x | 0.4x~0.8x | - | [api.linktoagi.com](https://api.linktoagi.com/) |
 | Levogat | 0.07x~1.8x | 0.18x~2.2x | 0.15x~1.91x | - | [api.levogat.com](https://api.levogat.com/) |
 | APIClaw | 包月 | 包月 | - | - | [apiclaw.biz](https://apiclaw.biz/) |
 | TeamoRouter | 0.1x~0.2x | 0.1x~0.2x | 0.1x~0.2x | - | [teamorouter.cn](https://teamorouter.cn/) |
@@ -124,7 +123,7 @@ All in One的中转站聚合平台
 | WanAPIs | 按量 | 按量 | 按量 | - | [wanapis.com](https://wanapis.com/) |
 | PingCode AI | 按量 | 按量 | 按量 | - | [pingcode.ai](https://pingcode.ai/) |
 | 狸念API | 1x | 1x | 1x | - | [api.linianai.com](https://api.linianai.com/) |
-| huanvel | 0.15x | 0.6x | - | - | [huanvel.com](https://huanvel.com/) |
+| huanvel | 0.11x~0.2x | 0.37x~0.7x | 0.25x~0.45x | - | [huanvel.com](https://huanvel.com/) |
 | Redapi | 按量 | 按量 | 按量 | - | [redapi.vip](https://redapi.vip/) |
 | Tapix AI | 0.7x | 0.7x | 0.7x | - | [tapixai.com](https://tapixai.com/) |
 | 北洛API | 按量 | 按量 | 按量 | - | [beiluoxi.xyz](https://beiluoxi.xyz/) |
@@ -148,7 +147,7 @@ All in One的中转站聚合平台
 | code0 | 1x | 1x | 1x | - | [code0.ai](https://code0.ai/) |
 | YAPI | 按量 | 按量 | 按量 | - | [yapi.uk](https://yapi.uk/) |
 | BMCCA | 0.14x~0.21x | 0.14x~1.4x | - | 波动 | [cca.maya.today](https://cca.maya.today/) |
-| 雪绒驿站 | 0.01x~0.08x | 0.02x~0.22x | 0.05x~0.12x | - | [xuerongyizhan.cloud](https://xuerongyizhan.cloud) |
+| 雪绒驿站 | 0.02x~0.07x | 0.02x~0.22x | 0.05x~0.12x | - | [xuerongyizhan.cloud](https://xuerongyizhan.cloud) |
 | MartLLM | 0.011x~1x | 0.206x~1x | 0.006x~0.611x | - | [martllm.com](https://martllm.com/) |
 | RouteMesh | 按量 | 按量 | 按量 | - | [www.routemesh.ai](https://www.routemesh.ai/) |
 | 合流 API | - | 0.1x | - | - | [interflow.lumemodo.com](https://interflow.lumemodo.com/) |
@@ -180,7 +179,15 @@ All in One的中转站聚合平台
 | 川行 PicklePort | 按量 | 按量 | 按量 | - | [pickleportapi.com](https://pickleportapi.com/) |
 | 码愿 WishToApp | 0.045x~0.165x | 0.345x~1.265x | 0.23x~0.518x | - | [sub2api.wishtoapp.com](https://sub2api.wishtoapp.com/) |
 | Xcode API | 0.15x~0.6x | 0.35x~2.6x | 0.6x~0.8x | - | [xcodebest.com](https://xcodebest.com/) |
-| vola | 0.05x | - | - | - | [vola.buzz](https://vola.buzz/) |
+| vola | 0.03x~0.05x | - | - | - | [vola.buzz](https://vola.buzz/) |
+| QuickRouter | 按量 | 按量 | 按量 | - | [quickrouter.ai](https://quickrouter.ai/) |
+| LwyLink | 0.1x~0.15x | - | 0.6x | - | [lwylink.xyz](https://lwylink.xyz/) |
+| AIGROW | 按量 | 按量 | 按量 | - | [aigrow.gg](https://aigrow.gg/zh/ai-api) |
+| I Code Easy | 按量 | 按量 | 按量 | - | [icodeeasy.ai](https://icodeeasy.ai/) |
+| SpadaApi | 1x | 1x~1.2x | 1x | - | [spadaapi.com](https://spadaapi.com/) |
+| AzYun | 1.5x | 1.5x | 1.5x | - | [www.azyun.com](https://www.azyun.com/) |
+| AG_> | 0.1x~0.15x | 0.27x | - | - | [api.getag.org](https://api.getag.org/) |
+| PiCode AI | 按量 | 按量 | 按量 | - | [picode.ai](https://picode.ai/) |
 
 ## Star History
 
