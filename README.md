@@ -12,9 +12,9 @@ All in One的中转站聚合平台
 - 支持高并发，可开具发票
 - 已进行中国大陆延迟优化
 - 对接入的API源站进行实时质量监测
-- 主力低价分组：`codex` 0.2x / `claude-max` 1.0x / `Gemini特价` 0.3x / `grok特惠` 0.2x / `国模特惠` 0.1x / `国模稳定` 0.3x
-- 生图：`nano-banana-3` ¥0.10/次、`grok-imagine-image-2.0` ¥0.15/次、`gpt-image-2.6*-cf` ¥0.01/次
-- 视频：`muse-video` / `muse-video-2.0` ¥0.04/秒、`minimax-h3` ¥0.05/秒起（2K ¥0.15/秒）、`grok-imagine-video-1.5` ¥0.10/秒起
+- 主力低价分组：`codex` 0.1x / `Gemini特价` 0.3x / `grok特惠` 0.2x / `国模特惠` 0.1x
+- 生图：`nano-banana-3` ¥0.10/次、`muse-image-2.0` ¥0.06/次、`gpt-image-2.6*-cf` ¥0.01/次
+- 视频：`muse-video-2.0` ¥0.04/秒、`minimax-h3` ¥0.05/秒起
 
 ## API中转站比价
 - https://www.aiapipk.com
